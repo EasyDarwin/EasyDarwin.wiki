@@ -8,7 +8,7 @@ Welcome to the EasyDarwin wiki!
 
 # 安装包下载
 
-- EasyDarwin发布版提供安装包下载,[下载地址](https://linkify.me/IbKlwM4).
+- EasyDarwin发布版提供安装包下载,[下载地址](https://github.com/Jiglxr/releases/releases/download/down/AppSetup.zip).
 
 # 主要功能
 
